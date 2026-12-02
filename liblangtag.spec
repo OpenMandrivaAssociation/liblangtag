@@ -7,10 +7,10 @@
 Summary:	An interface library to access tags for identifying languages
 Name:		liblangtag
 Version:	0.6.7
-Release:	2
+Release:	3
 Group:		System/Internationalization
 License:	LGPLv3+
-Url:		https://tagoh.bitbucket.org/liblangtag/
+Url:		https://gitlab.com/tagoh/liblangtag
 Source0:	https://bitbucket.org/tagoh/liblangtag/downloads/%{name}-%{version}.tar.bz2
 Patch2:		fix-linking.diff
 

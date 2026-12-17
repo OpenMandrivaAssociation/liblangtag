@@ -6,13 +6,12 @@
 
 Summary:	An interface library to access tags for identifying languages
 Name:		liblangtag
-Version:	0.6.7
-Release:	3
+Version:	0.6.8
+Release:	1
 Group:		System/Internationalization
 License:	LGPLv3+
 Url:		https://gitlab.com/tagoh/liblangtag
-Source0:	https://bitbucket.org/tagoh/liblangtag/downloads/%{name}-%{version}.tar.bz2
-Patch2:		fix-linking.diff
+Source0:	https://gitlab.com/tagoh/liblangtag/-/releases/%{version}/downloads/%{name}-%{version}.tar.bz2
 
 BuildRequires:	autoconf
 BuildRequires:	automake
@@ -62,7 +61,6 @@ developing applications that use %{name}.
 
 %prep
 %setup -q
-%autopatch -p1
 
 %build
 %configure \

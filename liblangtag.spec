@@ -1,4 +1,7 @@
 %define _disable_rebuild_configure 1
+# Extension modules are libtool -module plugins. They pick up liblangtag
+# symbols when the library dlopens them.
+%global _disable_ld_no_undefined 1
 
 %define major	1
 %define libname	%mklibname langtag %{major}
